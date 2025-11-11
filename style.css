@@ -1,0 +1,153 @@
+:root {
+  --bg: #0f1724;
+  --card: #0b1120;
+  --accent: #7c3aed;
+  --muted: #9aa4b2;
+  --text: #e6eef8;
+  --glass: rgba(255, 255, 255, 0.03);
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #061022 0%, #071a2b 100%);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 20px;
+  background: var(--glass);
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.6);
+  width: 100%;
+  max-width: 1000px;
+}
+
+/* Profile Section */
+.profile {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), #1e90ff);
+  color: #fff;
+  font-size: 28px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.name {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.meta {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 2px 0;
+}
+
+.badge {
+  display: inline-block;
+  background: var(--glass);
+  color: var(--muted);
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.bio {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+.links {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.link-btn {
+  text-decoration: none;
+  color: var(--text);
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: background 0.3s;
+}
+
+.link-btn:hover {
+  background: var(--accent);
+}
+
+/* Main Section */
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background: var(--glass);
+  border-radius: 12px;
+  padding: 18px;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 18px;
+  color: var(--accent);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.contact p {
+  margin: 5px 0;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+  .avatar {
+    width: 70px;
+    height: 70px;
+  }
+}
